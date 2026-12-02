@@ -21,7 +21,7 @@ O **Gerador de Certificados PVA (Programa de Voluntariado Acadêmico)** é uma f
 A aplicação foi reformulada para rodar **inteiramente no navegador**, sem a necessidade de instalar interpretadores Python, pacotes adicionais ou ferramentas de terminal. O processamento da planilha de participantes e a renderização gráfica dos certificados são executados localmente, garantindo total privacidade e velocidade instantânea.
 
 > [!NOTE]
-> Para acessar a versão clássica desenvolvida originalmente em Python puro (Pillow/Pandas), consulte a branch [`python-version`](https://github.com/brunomarafiga/Criacao_certificados/tree/python-version).
+> Para acessar a versão clássica desenvolvida originalmente em Python puro (Pillow/Pandas), consulte a branch [`python-version`](https://github.com/brunomarafiga/gerador-certificados-ufpr/tree/python-version).
 
 ---
 
@@ -29,7 +29,7 @@ A aplicação foi reformulada para rodar **inteiramente no navegador**, sem a ne
 
 ### 🔗 Acesso Imediato
 Acesse a aplicação pronta no GitHub Pages:  
-👉 **[brunomarafiga.github.io/Criacao_certificados](https://brunomarafiga.github.io/Criacao_certificados/)**
+👉 **[brunomarafiga.github.io/gerador-certificados-ufpr](https://brunomarafiga.github.io/gerador-certificados-ufpr/)**
 
 ### 📋 Passo a Passo
 1. **Prepare sua Planilha Excel (`.xlsx`):**  
